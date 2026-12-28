@@ -1,0 +1,17 @@
+
+h2 + p {
+    color: blue;
+    font-weight: bold;
+}
+
+h3 + ul {
+    background-color: lightblue;
+}
+
+p + p {
+    margin-left: 30px;
+}
+
+label + input {
+    border: 2px solid green;
+}
